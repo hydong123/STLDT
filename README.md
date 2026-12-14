@@ -39,14 +39,14 @@ cd STLDT
 Then, we suggest creating a new conda environment:
 
 ```bash
-conda create -n stldt python=3.10
+conda create -n stldt python=3.8.20
 conda activate stldt
 ```
 
-Install PyTorch according to your CUDA environment and install the other required packages.
+Additionally, install the required packages:
 
 ```bash
-pip install numpy pandas scipy scanpy timm
+pip install -r requirements.txt
 ```
 
 ## Datasets
