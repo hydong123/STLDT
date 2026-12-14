@@ -9,13 +9,23 @@ STLDT is a two-stage deep generative framework that integrates spatially informe
 
 ## Software dependencies
 
-- Python
-- PyTorch
-- NumPy
-- Pandas
-- SciPy
-- Scanpy
-- timm
+Python==3.8.20 <br />
+torch==2.0.1 <br />
+torchvision==0.15.2 <br />
+numpy==1.22.0 <br />
+pandas==1.5.3 <br />
+scipy==1.10.1 <br />
+scanpy==1.9.1 <br />
+anndata==0.8.0 <br />
+timm==1.0.19 <br />
+scikit-learn==1.3.2 <br />
+matplotlib==3.6.3 <br />
+h5py==3.11.0 <br />
+numba==0.55.2 <br />
+seaborn==0.12.2 <br />
+squidpy==1.2.3 <br />
+statsmodels==0.14.1 <br />
+tqdm==4.67.1 <br />
 
 ## Set up
 
