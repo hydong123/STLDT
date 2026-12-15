@@ -3,7 +3,7 @@
 
 A Latent Diffusion Framework for Spatial Transcriptomics Simulation and Controllable Virtual Tissue Generation
 
-![Overview of STLDT](framework.png)
+![Overview of STLDT]
 
 STLDT is a two-stage deep generative framework that integrates spatially informed variational representation learning with label-guided latent diffusion for realistic spatial transcriptomics simulation and controllable virtual tissue generation.
 
